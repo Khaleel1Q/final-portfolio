@@ -1,0 +1,11 @@
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">ZK</span><span class="brand-name">{{portfolio.name}}</span></a>
+  <nav>
+    <button (click)="navigate.emit('about')">About</button>
+    <button (click)="navigate.emit('skills')">Skills</button>
+    <button (click)="navigate.emit('experience')">Experience</button>
+    <button (click)="navigate.emit('highlights')">Highlights</button>
+    <button (click)="navigate.emit('education')">Education</button>
+  </nav>
+  <button class="theme" (click)="themeToggle.emit()">{{darkMode ? '☀' : '☾'}} {{darkMode ? 'Light' : 'Dark'}}</button>
+</header>

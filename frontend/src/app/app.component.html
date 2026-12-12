@@ -1,0 +1,27 @@
+<ng-container *ngIf="portfolio as p; else state">
+  <app-topbar
+    [portfolio]="p"
+    [darkMode]="darkMode"
+    (navigate)="scrollTo($event)"
+    (themeToggle)="toggleTheme()">
+  </app-topbar>
+
+  <main>
+    <app-hero [portfolio]="p" (navigate)="scrollTo($event)"></app-hero>
+    <app-skills [portfolio]="p"></app-skills>
+    <app-experience [portfolio]="p"></app-experience>
+    <app-highlights [portfolio]="p"></app-highlights>
+    <app-education [portfolio]="p"></app-education>
+    <app-cta [portfolio]="p"></app-cta>
+  </main>
+
+  <app-footer [portfolio]="p"></app-footer>
+</ng-container>
+
+<ng-template #state>
+  <div class="state">
+    <div class="loader" *ngIf="loading"></div>
+    <h2>{{loading ? 'Loading portfolio…' : 'Portfolio unavailable'}}</h2>
+    <p *ngIf="!loading">{{error}}</p>
+  </div>
+</ng-template>

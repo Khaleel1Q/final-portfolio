@@ -1,0 +1,15 @@
+<section class="section" id="highlights">
+  <header><small>03</small><div><label>IMPACT</label><h2>Selected highlights.</h2></div></header>
+  <div class="highlights-carousel">
+    <button class="carousel-button carousel-button-prev" type="button"
+      aria-label="Previous highlights" (click)="scrollCarousel(highlightsTrack, -1)">&#8592;</button>
+    <div class="highlights-track" #highlightsTrack>
+      <article class="highlight-card" *ngFor="let item of portfolio.highlights; let i = index">
+        <small>0{{i + 1}}</small>
+        <p>{{item}}</p>
+      </article>
+    </div>
+    <button class="carousel-button carousel-button-next" type="button"
+      aria-label="Next highlights" (click)="scrollCarousel(highlightsTrack, 1)">&#8594;</button>
+  </div>
+</section>
