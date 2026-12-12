@@ -1,7 +1,7 @@
 <section class="hero" id="about">
   <div>
     <div class="eyebrow"><i></i> Available for frontend opportunities</div>
-    <h1>{{portfolio.title}}</h1><p class="hero-name">{{portfolio.name}}</p><p class="tagline">{{portfolio.tagline}}</p>
+    <h1>{{portfolio.name}}</h1><p class="hero-name">{{portfolio.title}}</p><p class="tagline">{{portfolio.tagline}}</p>
     <p class="summary">{{portfolio.summary}}</p>
     <div class="actions"><button class="primary" (click)="navigate.emit('experience')">View experience ↗</button><a class="secondary" [href]="'mailto:' + portfolio.contact.email">Contact me</a></div>
     <div class="contact">{{portfolio.contact.email}} <span>•</span> {{portfolio.contact.phone}} <span>•</span> {{portfolio.contact.location}}</div>
