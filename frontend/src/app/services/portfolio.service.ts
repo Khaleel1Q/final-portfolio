@@ -6,7 +6,7 @@ import { Education, Experience, Portfolio, Profile, Skills } from '../models/por
 @Injectable({ providedIn: 'root' })
 export class PortfolioService {
   private http = inject(HttpClient);
-  private api = 'http://localhost:5000/api/portfolio';
+  private api = 'https://final-portfolio-ohg3.onrender.com/api/portfolio';
 
   getProfile(): Observable<Profile> {
     return this.http.get<Profile>(`${this.api}/profile`);
