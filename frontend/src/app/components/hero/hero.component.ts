@@ -6,4 +6,17 @@ import { Portfolio } from '../../models/portfolio.model';
 export class HeroComponent {
   @Input({ required: true }) portfolio!: Portfolio;
   @Output() navigate = new EventEmitter<string>();
+
+  readonly resumeDownloadName = this.createResumeDownloadName();
+
+  private createResumeDownloadName() {
+    const now = new Date();
+    const date = [
+      now.getFullYear(),
+      String(now.getMonth() + 1).padStart(2, '0'),
+      String(now.getDate()).padStart(2, '0')
+    ].join('-');
+
+    return `Z_Mohammed_Khaleelulla_${date}.pdf`;
+  }
 }
