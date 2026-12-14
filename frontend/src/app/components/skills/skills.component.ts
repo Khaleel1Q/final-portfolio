@@ -1,8 +1,9 @@
 import { Component, Input } from '@angular/core';
 import { CommonModule } from '@angular/common';
 import { Portfolio } from '../../models/portfolio.model';
+import { CarouselComponent } from '../carousel/carousel.component';
 
-@Component({ selector: 'app-skills', standalone: true, imports: [CommonModule], templateUrl: './skills.component.html' })
+@Component({ selector: 'app-skills', standalone: true, imports: [CommonModule, CarouselComponent], templateUrl: './skills.component.html' })
 export class SkillsComponent {
   @Input({ required: true }) portfolio!: Portfolio;
   skillGroups() { return [
@@ -13,22 +14,4 @@ export class SkillsComponent {
     { label: 'Leadership', items: this.portfolio.skills.softSkills },
     { label: 'Tools & Practices', items: this.portfolio.skills.tools }
   ]; }
-
-  scrollCarousel(track: HTMLElement, direction: -1 | 1) {
-    const card = track.querySelector<HTMLElement>('.skill-card');
-    const distance = card ? card.offsetWidth + 16 : track.clientWidth * 0.8;
-    const maxScroll = track.scrollWidth - track.clientWidth;
-
-    if (direction === 1 && track.scrollLeft >= maxScroll - 2) {
-      track.scrollTo({ left: 0, behavior: 'smooth' });
-      return;
-    }
-
-    if (direction === -1 && track.scrollLeft <= 2) {
-      track.scrollTo({ left: maxScroll, behavior: 'smooth' });
-      return;
-    }
-
-    track.scrollBy({ left: distance * direction, behavior: 'smooth' });
-  }
 }

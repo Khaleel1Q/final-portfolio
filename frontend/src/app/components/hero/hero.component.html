@@ -4,6 +4,6 @@
     <h1>{{portfolio.name}}</h1><p class="hero-name">{{portfolio.title}}</p><p class="tagline">{{portfolio.tagline}}</p>
     <p class="summary">{{portfolio.summary}}</p>
     <div class="actions"><button class="primary" (click)="navigate.emit('experience')">View experience ↗</button><a class="secondary" [href]="'mailto:' + portfolio.contact.email">Contact me</a></div>
-    <div class="contact">{{portfolio.contact.email}} <span>•</span> {{portfolio.contact.phone}} <span>•</span> {{portfolio.contact.location}}</div>
+    <div class="contact">{{portfolio.contact.email}} <span>•</span> {{portfolio.contact.phone}} <ng-container *ngIf="portfolio.contact.linkedin"><span>•</span> <a [href]="portfolio.contact.linkedin" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></ng-container> <span>•</span> {{portfolio.contact.location}}</div>
   </div>
 </section>

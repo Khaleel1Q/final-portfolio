@@ -1,0 +1,114 @@
+.experience-mobile-details {
+  display: none;
+}
+
+.experience-dialog {
+  position: relative;
+  flex-direction: column;
+  width: min(640px, calc(100vw - 32px));
+  max-height: 80vh;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  padding: 0;
+  background: var(--surface);
+  color: var(--text);
+}
+
+.experience-dialog[open] {
+  display: flex;
+}
+
+.experience-dialog::backdrop {
+  background: #0009;
+  backdrop-filter: blur(4px);
+}
+
+.experience-dialog-header {
+  position: relative;
+  flex: 0 0 auto;
+  border-bottom: 1px solid var(--line);
+  padding: clamp(24px, 5vw, 40px);
+  padding-right: 72px;
+}
+
+.experience-dialog h3 {
+  margin: 12px 0 8px;
+  font-size: clamp(24px, 5vw, 32px);
+}
+
+.experience-dialog-company {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.experience-dialog-content {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 24px clamp(24px, 5vw, 40px);
+}
+
+.experience-dialog ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.experience-dialog li {
+  margin-bottom: 12px;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.experience-dialog-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 36px;
+  height: 36px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 22px;
+}
+
+@media (max-width: 900px) {
+  .experience-card {
+    min-height: 0;
+    padding: 24px;
+  }
+
+  .experience-card ul,
+  .experience-more {
+    display: none;
+  }
+
+  .experience-position {
+    margin-bottom: 22px;
+  }
+
+  .job-top {
+    display: flex;
+    align-items: flex-start;
+  }
+
+  .job-top > div:first-child {
+    min-width: 0;
+  }
+
+  .job-top h3 {
+    font-size: clamp(22px, 6vw, 30px);
+  }
+
+  .experience-mobile-details {
+    display: inline-flex;
+    margin-top: 20px;
+    border: 1px solid var(--line);
+    padding: 9px 13px;
+    background: transparent;
+    color: var(--text);
+    font-size: 12px;
+    font-weight: 700;
+  }
+}

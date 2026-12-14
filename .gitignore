@@ -1,3 +1,9 @@
 node_modules/
 dist/
 .angular/
+
+.env
+.env.*
+!.env.example
+
+https://final-portfolio-ohg3.onrender.com

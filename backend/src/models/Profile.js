@@ -8,7 +8,8 @@ const ProfileSchema = new mongoose.Schema({
   contact: {
     location: String,
     phone: String,
-    email: String
+    email: String,
+    linkedin: String
   }
 }, { timestamps: true });
 

@@ -7,5 +7,6 @@ export interface Profile {
     location: string;
     phone: string;
     email: string;
+    linkedin?: string;
   };
 }

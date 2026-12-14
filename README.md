@@ -13,9 +13,12 @@ Portfolio website for **Z Mohammed Khaleelulla — Senior Frontend Developer**.
 1. Install MongoDB locally or use MongoDB Atlas.
 2. `cd backend`
 3. `npm install`
-4. Copy `.env.example` to `.env` and set `MONGODB_URI`.
-5. `npm run seed`
-6. `npm run dev`
+4. Copy `.env.example` to `.env` and set `MONGODB_URI` to your MongoDB Atlas connection string. Include a database name in the path (for example, `/angular_portfolio`) so the data is not written to the default `test` database. URL-encode any special characters in the database user's password.
+5. In Atlas, allow your current IP under **Network Access** and confirm the database user has read/write access.
+6. `npm run seed`
+7. `npm run dev`
+
+The seed command requires `backend/.env`; `.env.example` is only a template and is not loaded automatically. The command logs the connected database name. If Atlas times out, check Network Access and the cluster state; if authentication fails, verify the database user's credentials and URL-encode special password characters.
 
 API: `http://localhost:5000/api/portfolio`
 

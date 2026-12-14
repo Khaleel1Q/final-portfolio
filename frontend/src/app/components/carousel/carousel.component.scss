@@ -1,0 +1,55 @@
+:host {
+  display: block;
+}
+
+.carousel {
+  position: relative;
+}
+
+.carousel-button {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel-button-prev {
+  right: auto;
+  left: -72px;
+}
+
+.carousel-button-next {
+  right: -72px;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 1px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+
+.carousel-track::-webkit-scrollbar {
+  display: none;
+}
+
+@media (max-width: 900px) {
+  .carousel {
+    padding-bottom: 60px;
+  }
+
+  .carousel-button {
+    top: auto;
+    bottom: 8px;
+    transform: none;
+  }
+
+  .carousel-button-prev {
+    right: auto;
+    left: calc(50% - 48px);
+  }
+
+  .carousel-button-next {
+    right: calc(50% - 48px);
+  }
+}

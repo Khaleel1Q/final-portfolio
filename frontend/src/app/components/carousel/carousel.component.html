@@ -1,0 +1,9 @@
+<div class="carousel">
+  <button *ngIf="showControls" class="carousel-button carousel-button-prev" type="button"
+    [attr.aria-label]="previousLabel" (click)="scroll(-1)">&#8592;</button>
+  <div class="carousel-track" #track>
+    <ng-content></ng-content>
+  </div>
+  <button *ngIf="showControls" class="carousel-button carousel-button-next" type="button"
+    [attr.aria-label]="nextLabel" (click)="scroll(1)">&#8594;</button>
+</div>

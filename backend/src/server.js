@@ -11,7 +11,12 @@ app.get('/api/health', (_req, res) => res.json({ status: 'ok' })); app.use('/api
 const data = {
     name: 'Z Mohammed Khaleelulla', title: 'Senior Frontend Developer',
     tagline: 'Angular • TypeScript • Frontend Architecture • Performance',
-    contact: { location: 'Bangalore, India', phone: '+91 8971011301', email: 'khaleelmohammed0770@gmail.com' },
+    contact: {
+        location: 'Bangalore, India',
+        phone: '+91 8971011301',
+        email: 'khaleelmohammed0770@gmail.com',
+        linkedin: 'https://www.linkedin.com/in/mohammed-khaleelulla-z-a2b370180/'
+    },
     summary: 'Senior Frontend Developer with 5 years of experience building and supporting enterprise web applications with Angular, TypeScript, JavaScript, RxJS, HTML5, CSS3, and SCSS. Experienced in owning Angular modules from requirements through production, improving application performance, upgrading Angular applications, and building reusable frontend components. Also experienced with REST APIs, Node.js, Express.js, and PostgreSQL, with hands-on experience mentoring developers and working closely with cross-functional teams.',
     skills: {
         frontend: ['Angular', 'TypeScript', 'JavaScript', 'RxJS', 'HTML5', 'CSS3', 'SCSS', 'Bootstrap', 'PrimeNG', 'Angular Material'],
